@@ -1,0 +1,10 @@
+:root{color-scheme:light;--ink:#162c38;--land:#ecf1f1;--accent:#096b64;--rule:#b9c9c9}
+*{box-sizing:border-box}body{margin:0;background:var(--land);color:var(--ink);font:17px/1.45 system-ui,sans-serif}
+header{background:#142e3a;color:#fff}header div,main{max-width:960px;margin:auto;padding:14px 30px}header div{display:flex;justify-content:space-between;align-items:center;gap:15px}header a{color:white}header strong{letter-spacing:.05em}main{padding-top:24px;padding-bottom:42px}
+h1,h2,p{margin:0 0 12px}h1{font:600 clamp(30px,5vw,48px)/1.08 Georgia,serif;letter-spacing:-.035em}h2{font:600 25px/1.2 Georgia,serif}.lead{max-width:64ch;color:#425c68}
+section,.panel{background:white;border:1px solid var(--rule);padding:20px 24px;margin:16px 0;border-radius:10px}fieldset{border:0;padding:0;margin:0}legend,label{font-weight:600}label{display:block;margin:5px 0}input,select,textarea{font:inherit;background:#fff;border:1px solid #91a7a8;border-radius:5px;padding:8px;width:100%;color:inherit}textarea{resize:vertical;min-height:58px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}.wide{grid-column:1/-1}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:14px}
+button,.action{font:600 16px/1.25 system-ui;color:white;border:1px solid var(--accent);background:var(--accent);padding:10px 16px;border-radius:5px;cursor:pointer}.alt{color:var(--ink);background:white;border-color:var(--rule)}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #e79c27;outline-offset:2px}
+a{color:#075f63}small{font-size:14px}.status{margin-top:12px;font-weight:600;color:#075f63}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--rule);padding:9px;text-align:left;vertical-align:top}th{background:#e8f2ee}.stat{display:inline-block;margin-right:20px}.error{color:#952a28}.muted{color:#516773}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:610px){header div,main{padding-left:16px;padding-right:16px}.grid{grid-template-columns:1fr}section,.panel{padding:15px}.actions button{flex-grow:1}}
